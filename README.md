@@ -42,7 +42,7 @@ python app.py
 ```bash
 # Just open in browser — no server needed!
 # Windows: double-click frontend/index.html
-# Or open: file:///C:/Users/hp/OneDrive/Desktop/anotherone/frontend/index.html
+# Or open: file:///C:/Users/hp/OneDrive/Desktop/final_ts/frontend/index.html
 
 # For live reload (optional):
 cd frontend
@@ -61,11 +61,11 @@ bash deploy.sh
 ```
 
 ### Backend → Render.com (free)
-1. render.com → New Web Service → Connect `foodpredictor-backend`
+1. render.com → New Web Service → Connect `tsbackground`
 2. Auto-detects `render.yaml` → Deploy
 
 ### Frontend → Netlify (free)
-1. app.netlify.com → Add site → Import from Git → `foodpredictor-frontend`
+1. app.netlify.com → Add site → Import from Git → `tsfrontend`
 2. Deploy
 
 ### Connect them
