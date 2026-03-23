@@ -90,3 +90,4 @@ After deploying backend, update `frontend/js/app.js` line 4:
 Price = BASE × County Multiplier × Seasonal Factor × Inflation (7.2%/yr since 2020) × ±2% noise
 ```
 # tsbackground
+# tsfrontend
